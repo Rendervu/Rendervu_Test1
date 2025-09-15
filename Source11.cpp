@@ -18,5 +18,7 @@ int main()
 	while(true){
 		cout << "Test1";
 	}
+	int a = 5;
+	cout << a;
 	
 }
