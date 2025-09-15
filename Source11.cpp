@@ -21,4 +21,6 @@ int main()
 	int a = 5;
 	cout << a;
 	
+	
+	cout << "This is a second branch";
 }
